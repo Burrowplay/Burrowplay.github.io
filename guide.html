@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使い方ガイド | Burrow</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><span class="logo">B</span>Burrow</a>
+  <nav><a href="index.html">トップ</a><a href="guide.html" class="sel">使い方</a><a href="en.html">English</a></nav>
+</header>
+
+<main class="doc">
+  <h1>使い方ガイド</h1>
+  <p class="lead">ホスト（サーバーを立てる人）と、友達（参加する人）に分けて説明します。むずかしい言葉は使いません。迷ったら、上から順番にやれば大丈夫です。</p>
+
+  <div class="toc">
+    <a href="#host">ホストのやること（初回 約 5 分）</a>
+    <a href="#friend">友達のやること（約 1 分）</a>
+    <a href="#trouble">うまくいかないとき</a>
+  </div>
+
+  <section id="host">
+    <h2>ホストのやること</h2>
+    <p class="muted">用意するもの：Windows 10/11 の PC、Minecraft Java 版、Google などのアカウント（Tailscale の無料登録に使います）。</p>
+
+    <ol class="steps">
+      <li>
+        <h3>Burrow を開く</h3>
+        <p>ダウンロードした zip を展開して、<b>Burrow.exe</b> をダブルクリックします。インストールは不要です。「Windows によって PC が保護されました」と出たら、「詳細情報」→「実行」を押します。最初の接続のときに「Windows セキュリティ」の確認（ネットワークへのアクセス）が出たら「許可」を押してください。許可すると友達との通信が速くなります（キャンセルしても、遅めの経路でつながります）。</p>
+        <figure><img src="img/host-welcome.png" alt="Burrow の最初の画面。サーバー、接続、招待の 3 つの行が並んでいる"><figcaption>最初の画面。やることが 3 つ並び、今やる行のボタンが色付きになります。</figcaption></figure>
+      </li>
+      <li>
+        <h3>サーバーを作る</h3>
+        <p>「サーバーを作る」を押します。</p>
+        <ul>
+          <li><b>Mod なしで遊ぶ</b>：「空のサーバー」で「バニラ」と版を選びます（無料版はここから始まります）。</li>
+          <li><b>Mod パックで遊ぶ</b>（Pro）：「Mod パックで遊ぶ」で、遊びたい Mod パックを選びます（人気順に並んでいます）。</li>
+          <li><b>Mod を 1 つずつ選ぶ</b>（Pro）：「Mod を選んで遊ぶ」で検索して足します。前提の Mod は自動で入ります。</li>
+          <li><b>手元の Mod パックを使う</b>（Pro）：「フォルダから取り込む」で、CurseForge アプリや Prism Launcher で入れた Mod パックを選びます。</li>
+        </ul>
+        <p>「あなたの Minecraft ID」は、Minecraft Launcher でログインしている名前が自動で入ります。下の「Minecraft の利用規約（EULA）に同意する」にチェックして「サーバーを作成」。サーバーのファイルと Java は自動でダウンロードされ、進み具合と残り時間が表示されます。</p>
+      </li>
+      <li>
+        <h3>接続を設定する（初回だけ・約 1〜2 分）</h3>
+        <p>「接続を設定する」を押すと、手順が 1 つずつ表示されます。</p>
+        <figure><img src="img/host-setup.png" alt="接続設定の画面。ログイン、キーをコピー、範囲を制限の 3 段階が上に並び、今の段階のボタンが出ている"><figcaption>接続設定。上の 3 段のうち、今の段階だけが表示されます。</figcaption></figure>
+        <ol class="sub">
+          <li><b>ログイン</b>：「ブラウザーでログイン」を押すとブラウザが開きます。Google などで Tailscale にログインします（無料）。普段使いの Tailscale があっても、<b>サーバー専用に新しく作る</b>のがおすすめです。</li>
+          <li><b>キーをコピー</b>：ログインが終わると、Tailscale の Keys ページが自動で開きます。「Generate access token…」→「Generate access token」→「Copy」の順に押すだけです。<b>コピーしたキーは Burrow が自動で読み取ります</b>（貼り付けは不要です）。</li>
+          <li><b>範囲を制限</b>：招待した端末が、この PC の Minecraft にだけ接続できるように、自動で設定します。Burrow 以外のタグ付きの端末に影響するときだけ、内容を見せて確認します。</li>
+        </ol>
+        <p class="note">キーは、設定が終わると自動で「招待コードを作るだけの専用キー」に切り替わり、元のキーは無効になります。もう一度コピーする必要はありません。</p>
+      </li>
+      <li>
+        <h3>サーバーを起動して、友達を招待する</h3>
+        <p>サーバーの画面で「起動」を押します。「友達を招待」→「招待コードを作る」→「<b>案内文ごとコピー</b>」。LINE や Discord に貼り付けて送れば完了です。案内文には、友達が Burrow Join を入手するページのリンクも入っています。</p>
+        <figure><img src="img/host-overview.png" alt="サーバーの概要画面。招待の一覧、参加中の友達、この PC から遊ぶときのアドレスが並んでいる"><figcaption>「概要」タブ。送った招待、参加した友達、今の状態がひと目でわかります。</figcaption></figure>
+        <p class="note">招待コードは友達 1 人に 1 つ。1 回使うと無効になります。合鍵と同じなので、公開の場所には貼らないでください。</p>
+        <p class="note">ホスト自身は、同じ PC の Minecraft のマルチプレイで「概要」タブに出ているアドレス（ふつうは <code>localhost</code>）を追加して入ります。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="friend">
+    <h2>友達のやること</h2>
+    <p class="muted">用意するもの：Windows か Mac、Minecraft Java 版（公式の Minecraft Launcher で一度ログインしてあること）。</p>
+    <ol class="steps">
+      <li>
+        <h3>Burrow Join を開いて、招待コードを貼る</h3>
+        <p>案内文のリンク（<a href="join.html">Burrow Join のページ</a>）から <b>Burrow Join</b>（無料）を入手して開きます。招待コードを貼ると、自動でつながります。</p>
+        <figure class="narrow"><img src="img/join-code.png" alt="Burrow Join の招待コード入力画面"></figure>
+      </li>
+      <li>
+        <h3>準備ができるまで待つ</h3>
+        <p>サーバーと同じ版の Minecraft、Mod ローダー、Mod が自動でそろいます。進み具合と残り時間が表示されます。いつものワールドや Mod には触りません。Minecraft Launcher を開いていると「閉じてください」と出るので、閉じると自動で続きます。</p>
+      </li>
+      <li>
+        <h3>Minecraft Launcher でプレイ</h3>
+        <p>「準備ができました」と出たら「Minecraft Launcher を開く」を押します。「プレイ」ボタンの左の選択欄で <b>「Burrow · サーバー名」</b>を選んで「プレイ」。マルチプレイの一覧に、サーバーが最初から入っています。</p>
+        <figure class="narrow"><img src="img/join-ready.png" alt="準備完了の画面"></figure>
+        <p class="note">遊んでいる間は、Burrow Join のウィンドウを開いたままにしてください。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="trouble">
+    <h2>うまくいかないとき</h2>
+    <dl class="faq">
+      <dt>友達のランチャーに「Burrow · サーバー名」が出てこない</dt>
+      <dd>Minecraft Launcher をいったん閉じて開き直してください。それでも出ない場合は、Burrow Join で「切断」→ もう一度接続すると作り直されます。</dd>
+      <dt>「Minecraft Launcher が見つかりません」と出る</dt>
+      <dd>公式の Minecraft Launcher（Java 版）を一度起動してログインしてから、「もう一度試す」を押してください。Prism Launcher などを使う場合は、「自分で設定する場合」から Mod パックを保存して読み込めます。</dd>
+      <dt>「サーバーの Mod が更新されました」と出た</dt>
+      <dd>ホストが Mod を変えました。Minecraft を閉じてから「更新する」を押すと、新しい Mod にそろいます。</dd>
+      <dt>「停止中」と表示される</dt>
+      <dd>ホストの PC でサーバーが止まっています。ホストに起動してもらってください（Pro 版なら、サーバーの設定の「参加で自動起動」で、友達が来たら自動で起動できます）。</dd>
+      <dt>「招待コードが無効です」と出る</dt>
+      <dd>コードは 1 回だけ・期限つきです。ホストに新しいコードを作ってもらってください。</dd>
+      <dt>古い Forge（1.12.2 以前）のサーバー</dt>
+      <dd>サーバーは動きますが、友達側の Forge だけは Forge のサイトのインストーラーで一度入れてください。Mod は「自分で設定する場合」から Mod パックを保存して読み込めます。</dd>
+      <dt>PC をつけておくだけで遊べるようにしたい</dt>
+      <dd>設定の「Windows にサインインしたら、Burrow を裏で起動する」をオンにします。Pro 版の「参加で自動起動」と組み合わせると、ホストが何もしなくても友達が遊べます。</dd>
+      <dt>Pro を別の PC に移したい・前の PC が壊れた</dt>
+      <dd>前の PC の Burrow で「設定」→「このPCでの有効化を解除」を押してから、新しい PC でキーを入力します（キー 1 つで 3 台まで）。前の PC が手元にないときは、購入時のメールアドレスから burrowplay.support@gmail.com に連絡してください。こちらで解除します。</dd>
+      <dt>ライセンスキーが届かない</dt>
+      <dd>Polar から届いた購入確認のメール（迷惑メールのフォルダも）を確かめてください。見つからないときは、購入時のメールアドレスから burrowplay.support@gmail.com に連絡してください。</dd>
+      <dt>それでも解決しない</dt>
+      <dd>Burrow Join の下にある「診断情報を保存」で作ったファイルを、ホストかサポートに送ってください（招待コードやカギは入りません）。</dd>
+    </dl>
+  </section>
+</main>
+
+<footer class="foot"><nav class="legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="mailto:burrowplay.support@gmail.com">burrowplay.support@gmail.com</a></nav>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer>
+</body>
+</html>

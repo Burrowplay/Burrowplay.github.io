@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burrow | Privacy Policy</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="en.html"><span class="logo">B</span>Burrow</a>
+  <nav><a href="en.html">Home</a><a href="index.html">日本語</a></nav>
+</header>
+<main class="doc">
+<h1>Burrow Privacy Policy</h1>
+<p>Last updated: 2026-11-23</p>
+<p>This policy covers Burrow (the host app) and Burrow Join (the free app for invited friends). <b>Neither app runs on our servers or sends analytics or telemetry.</b> What they send goes directly to the services listed below, and only when you use the feature that needs it.</p>
+<h2>Burrow (the host app)</h2>
+<table class="compare"><tr><th>When</th><th>Sent to</th><th>What</th></tr><tr><td>Creating a server</td><td>Mojang (piston-meta.mojang.com, piston-data.mojang.com), Fabric (meta.fabricmc.net), Forge (maven.minecraftforge.net, files.minecraftforge.net), NeoForge (maven.neoforged.net), PaperMC (fill.papermc.io), Minecraft libraries (libraries.minecraft.net)</td><td>Requests for version lists, server files and installers</td></tr><tr><td>First start of a server</td><td>Eclipse Adoptium (api.adoptium.net, with the download served from github.com)</td><td>Request for the Java runtime</td></tr><tr><td>Searching and installing mods</td><td>Modrinth (api.modrinth.com, cdn.modrinth.com)</td><td>Search terms and download requests</td></tr><tr><td>Connecting friends</td><td>Tailscale (login, coordination and relay servers)</td><td>Your Tailscale login and this PC's device information, as needed to run the network; API calls you trigger (invite keys, device tags, the access-control policy)</td></tr><tr><td>Activating and checking a Pro license</td><td>Polar (api.polar.sh)</td><td>The license key, the activation ID, and a random label for this PC (for example "Burrow PC 3fa91c"). The PC's name is not sent</td></tr><tr><td>Discord notifications (optional)</td><td>Discord</td><td>Server name, start and stop, and player names, to the webhook you set</td></tr><tr><td>Checking for updates</td><td>burrowplay.github.io</td><td>A request for the latest version number</td></tr></table>
+<h2>Burrow Join (the app for invited friends)</h2>
+<table class="compare"><tr><th>When</th><th>Sent to</th><th>What</th></tr><tr><td>Joining with an invite code</td><td>Tailscale</td><td>The invite key from the code and this PC's device information, to join the host's network</td></tr><tr><td>Joining with an invite code</td><td>The host's PC (through Tailscale)</td><td>Requests for the server's details and the friends' modpack. The host sees this device's Tailscale name and address</td></tr><tr><td>Preparing Minecraft</td><td>Mojang (piston-meta.mojang.com, piston-data.mojang.com, libraries.minecraft.net), Fabric, Forge, NeoForge (as above), Modrinth (cdn.modrinth.com)</td><td>Requests for game, loader and mod files</td></tr><tr><td>Checking for updates</td><td>burrowplay.github.io</td><td>A request for the latest version number</td></tr></table>
+<p>Burrow Join writes to the Minecraft Launcher's folder (<code>.minecraft</code>): a profile named "Burrow · &lt;server name&gt;", the mod loader's version files, and the server in the multiplayer list. Your worlds, your other profiles and your mods are not changed. Its own data (a game folder per server) is in <code>%LOCALAPPDATA%\burrow</code>.</p>
+<h2>What the host receives about friends</h2>
+<p>When a friend joins, the host's Burrow stores, on the host's PC only: the friend's device name and Tailscale address, the Minecraft name they play as (for the server's list of players allowed to join), when they first and last connected, and the server's own logs. The host can block a device at any time.</p>
+<h2>Stored on your computer</h2>
+<p>Servers and worlds, backups, logs, app settings, the Tailscale login of the app, your Tailscale API token or invite-only key (if you register one), and your license key. On Windows the Tailscale credential and the license are encrypted for your Windows user account (DPAPI). Deleting the data folder (<code>%LOCALAPPDATA%\burrow</code>) removes all of it.</p>
+<p>To fill in your Minecraft name when you create a server, Burrow reads the name of the account signed in to the Minecraft Launcher from the launcher's files on your computer. Only the name is read, and it is not sent anywhere.</p>
+<h2>Diagnostics you send us</h2>
+<p>"Save diagnostics" makes a zip of logs, settings and status on your PC. Keys, tokens and invite codes are removed from it. It is only sent if you attach it to an email yourself. We use it only to answer your question and delete it when the matter is closed.</p>
+<h2>Purchases and support</h2>
+<p>Payments are handled by Polar as merchant of record; we receive the order details Polar provides (such as your email address). We use your email address and the messages you send us (to <a href="mailto:burrowplay.support@gmail.com">burrowplay.support@gmail.com</a>, a Gmail mailbox) only to deliver and support your license and to answer you, and we do not share them with anyone else.</p>
+<h2>Contact</h2>
+<p><a href="mailto:burrowplay.support@gmail.com">burrowplay.support@gmail.com</a></p>
+</main>
+<footer class="foot"><nav class="legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="mailto:burrowplay.support@gmail.com">burrowplay.support@gmail.com</a></nav>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer>
+</body>
+</html>
